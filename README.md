@@ -1,0 +1,1 @@
+# nn-MCA-2027-60Projects-Project3-IndustrialPredictiveMaintenance
